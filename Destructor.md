@@ -21,9 +21,32 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+```
+# Get user input
+name = input("Enter student name: ")
+
+# Define the class
+class Student:
+    # Default constructor
+    def __init__(self):
+        self.a = name   # assign input to instance variable
+
+    # Method to display message
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+
+# Create object
+s = Student()
+
+# Call method
+s.show()
+```
+
 
 ## 🧪 Output
 
-## Result
+<img width="691" height="359" alt="image" src="https://github.com/user-attachments/assets/6a689b38-981f-4523-9932-5153112bde90" />
 
+## Result
+The program was executed successfully. A Student class with a default (non-parameterized) constructor was created, and it correctly displayed a welcome message using the user-provided name.
