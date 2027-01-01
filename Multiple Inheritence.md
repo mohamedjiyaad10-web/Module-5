@@ -24,6 +24,34 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
+```
+class Grandchild(Child):
+    def __init__(self, name, age, location):
+        super().__init__(name, age)
+        self.location = location
+
+    def getLocation(self):
+        return self.location
+
+
+# User input
+name = input("Enter name: ")
+age = int(input("Enter age: "))
+location = input("Enter location: ")
+
+# Create object
+obj = Grandchild(name, age, location)
+
+# Display output
+print("\n--- Person Details ---")
+print("Name:", obj.getName())
+print("Age:", obj.getAge())
+print("Location:", obj.getLocation())
+```
 ## Output Example
+<img width="580" height="496" alt="image" src="https://github.com/user-attachments/assets/f894665f-ec4a-4369-901c-9024a65d0c37" />
+
+## Result
+Program was executed successfully
+
 
